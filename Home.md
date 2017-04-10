@@ -1,1 +1,1 @@
-Welcome to the dexer w[probolan 50](http://www.musclewarrior.net)!
+Welcome to the [probolan 50](http://www.musclewarrior.net) review!
